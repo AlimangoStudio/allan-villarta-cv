@@ -1,0 +1,622 @@
+{
+ "series": [
+  {
+   "id": "weight",
+   "short": "Weight myths",
+   "title": "Weight myths with the clinic doctor",
+   "group": "Client educational",
+   "blurb": "Myth or fact explainers on weight loss for Pilar Medical Aesthetic Clinic. Each caption lists its sources.",
+   "role": "plan the series, edit, captions, title thumbnail and publishing. The physician approves every health statement."
+  },
+  {
+   "id": "prp",
+   "short": "PRP series",
+   "title": "PRP explainer series",
+   "group": "Client educational",
+   "blurb": "Plain explainers on platelet-rich plasma for skin and hair, for Pilar Medical Aesthetic Clinic.",
+   "role": "script, edit, captions and scheduling, with voice work cleaned and mixed to a loudness standard. The physician approves every health statement."
+  },
+  {
+   "id": "treatments",
+   "short": "Treatment explainers",
+   "title": "Treatment explainers and launches",
+   "group": "Client educational",
+   "blurb": "Short films on single treatments: lasers, Botox, PDRN, glass skin and melasma care.",
+   "role": "script, edit, captions and publishing for the clinic. The physician approves every health statement."
+  },
+  {
+   "id": "ads",
+   "short": "Programme films",
+   "title": "Client programme films",
+   "group": "Client ads",
+   "blurb": "Films for the clinic weight management programme, made to bring people to a free consultation.",
+   "role": "concept, script, edit and publishing. Wording follows platform advertising rules for health services and is approved by the physician."
+  },
+  {
+   "id": "atvhist",
+   "short": "History and science",
+   "title": "Alimango TV: history and science",
+   "group": "Stories",
+   "blurb": "One-minute animated shorts that answer one question each, on YouTube Shorts and the Alimango TV Facebook Page.",
+   "role": "founder of the channel. I plan the series, write and fact-check the scripts, direct the animation and publish. AI tools help with voice and editing, and I review every episode."
+  },
+  {
+   "id": "atvbiz",
+   "short": "Business stories",
+   "title": "Alimango TV: business stories",
+   "group": "Stories",
+   "blurb": "Short animated stories of how well-known companies and founders started, including Philippine brands.",
+   "role": "founder of the channel. I plan the series, write and fact-check the scripts, direct the animation and publish. AI tools help with voice and editing, and I review every episode."
+  },
+  {
+   "id": "product",
+   "short": "Studio and product",
+   "title": "Alimango Studios and Alimango One",
+   "group": "Product",
+   "blurb": "Explainers and offer films for my own studio and its products, on the Alimango One Suite Facebook Page.",
+   "role": "concept, script, edit and publishing."
+  }
+ ],
+ "videos": [
+  {
+   "id": "3789440321231242",
+   "title": "Jogging every day but the scale will not move",
+   "series": "weight",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/3789440321231242",
+   "date": "2026-11-28",
+   "note": "Myth or fact explainer on exercise and weight. Sources are listed in the caption.",
+   "thumb": "thumbs/3789440321231242.jpg"
+  },
+  {
+   "id": "1145245611251368",
+   "title": "Intermittent fasting: myth or fact?",
+   "series": "weight",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1145245611251368",
+   "date": "2026-11-26",
+   "note": "Myth or fact explainer on fasting, with the studies it rests on named in the caption.",
+   "thumb": "thumbs/1145245611251368.jpg"
+  },
+  {
+   "id": "1151535020801638",
+   "title": "OMAD, one meal a day: myth or fact?",
+   "series": "weight",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1151535020801638",
+   "date": "2026-11-24",
+   "note": "Pilot of the weight myths series: what eating once a day does and does not do.",
+   "thumb": "thumbs/1151535020801638.jpg"
+  },
+  {
+   "id": "1660254618986185",
+   "title": "PRP, part 1: your own blood for skin and hair",
+   "series": "prp",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1660254618986185",
+   "date": "2026-11-09",
+   "note": "Animated explainer of what PRP is and how it works, in Taglish.",
+   "thumb": "thumbs/1660254618986185.jpg"
+  },
+  {
+   "id": "1110825368500837",
+   "title": "PRP, part 2: facial rejuvenation",
+   "series": "prp",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1110825368500837",
+   "date": "2026-11-10",
+   "note": "What PRP can and cannot do for dull skin, fine lines and acne scars.",
+   "thumb": "thumbs/1110825368500837.jpg"
+  },
+  {
+   "id": "2635100176913957",
+   "title": "PRP, part 3: understanding hair thinning first",
+   "series": "prp",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/2635100176913957",
+   "date": "2026-11-11",
+   "note": "Why hair thins, before any treatment is chosen.",
+   "thumb": "thumbs/2635100176913957.jpg"
+  },
+  {
+   "id": "1681660263352812",
+   "title": "PRP for hair loss: how a session goes",
+   "series": "prp",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1681660263352812",
+   "date": "2026-11-20",
+   "note": "Recut of an older clinic promo as a four-step English explainer with a soft music bed.",
+   "thumb": "thumbs/1681660263352812.jpg"
+  },
+  {
+   "id": "29212161921775208",
+   "title": "Pico laser: what can it really do?",
+   "series": "treatments",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/29212161921775208",
+   "date": "2026-11-08",
+   "note": "Explainer on pico laser and stubborn dark underarms.",
+   "thumb": "thumbs/29212161921775208.jpg"
+  },
+  {
+   "id": "1619640066304931",
+   "title": "Diode laser hair removal: why not every 2 weeks?",
+   "series": "treatments",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1619640066304931",
+   "date": "2026-11-06",
+   "note": "Explains the hair growth cycle behind laser session spacing.",
+   "thumb": "thumbs/1619640066304931.jpg"
+  },
+  {
+   "id": "4246850912273553",
+   "title": "Botox: frozen face or natural result?",
+   "series": "treatments",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/4246850912273553",
+   "date": "2026-11-04",
+   "note": "Myth busting on Botox and technique, in Taglish.",
+   "thumb": "thumbs/4246850912273553.jpg"
+  },
+  {
+   "id": "2009524959720118",
+   "title": "Whitening soap and retinol: why dark patches get worse",
+   "series": "treatments",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/2009524959720118",
+   "date": "2026-11-03",
+   "note": "Gentle care and sunscreen for melasma, instead of stronger products.",
+   "thumb": "thumbs/2009524959720118.jpg"
+  },
+  {
+   "id": "1669628867846571",
+   "title": "PDRN and exosomes: real or hype?",
+   "series": "treatments",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1669628867846571",
+   "date": "2026-11-01",
+   "note": "Plain explanation of two trending skin treatments.",
+   "thumb": "thumbs/1669628867846571.jpg"
+  },
+  {
+   "id": "1835123907620926",
+   "title": "RegenGlow Glass Skin by Pilar",
+   "series": "treatments",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1835123907620926",
+   "date": "2026-10-19",
+   "note": "Treatment launch film for a glass skin facial.",
+   "thumb": "thumbs/1835123907620926.jpg"
+  },
+  {
+   "id": "1046639871722505",
+   "title": "Glass skin: a 15 second teaser",
+   "series": "treatments",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1046639871722505",
+   "date": "2026-10-14",
+   "note": "Short teaser for the same treatment.",
+   "thumb": "thumbs/1046639871722505.jpg"
+  },
+  {
+   "id": "1121255254079117",
+   "title": "A clear plan from the doctor, before you pay",
+   "series": "ads",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1121255254079117",
+   "date": "2026-11-26",
+   "note": "Programme film for the clinic weight management service. A free consultation is the call to action.",
+   "thumb": "thumbs/1121255254079117.jpg"
+  },
+  {
+   "id": "1144738251784406",
+   "title": "Weight management with the doctor herself",
+   "series": "ads",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1144738251784406",
+   "date": "2026-11-26",
+   "note": "Programme film: who you talk to, what the first visit is, and how to book.",
+   "thumb": "thumbs/1144738251784406.jpg"
+  },
+  {
+   "id": "1186202404531709",
+   "title": "Climb the stairs without running out of breath",
+   "series": "ads",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1186202404531709",
+   "date": "2026-11-21",
+   "note": "Benefit-led film for the weight management programme.",
+   "thumb": "thumbs/1186202404531709.jpg"
+  },
+  {
+   "id": "1145167898006430",
+   "title": "Next year, the dress fits again",
+   "series": "ads",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1145167898006430",
+   "date": "2026-11-21",
+   "note": "Benefit-led film for the weight management programme, with a book-a-consultation call to action.",
+   "thumb": "thumbs/1145167898006430.jpg"
+  },
+  {
+   "id": "3478875452273043",
+   "title": "SEO, AEO, GEO: what is the difference?",
+   "series": "product",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/3478875452273043",
+   "date": "2026-11-12",
+   "note": "Explainer on search, answer engines and AI search for small businesses.",
+   "thumb": "thumbs/3478875452273043.jpg"
+  },
+  {
+   "id": "2731015850683634",
+   "title": "Appear in AI answers: AEO for small businesses",
+   "series": "product",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/2731015850683634",
+   "date": "2026-11-12",
+   "note": "Service film for Alimango Studios on being found in ChatGPT and Google AI answers.",
+   "thumb": "thumbs/2731015850683634.jpg"
+  },
+  {
+   "id": "1135598525508594",
+   "title": "Free Page analysis and report (Taglish)",
+   "series": "product",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1135598525508594",
+   "date": "2026-11-15",
+   "note": "Agency offer film. Variant A of two.",
+   "thumb": "thumbs/1135598525508594.jpg"
+  },
+  {
+   "id": "3229857130558472",
+   "title": "Free Page analysis and report (English)",
+   "series": "product",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/3229857130558472",
+   "date": "2026-11-15",
+   "note": "Agency offer film. Variant B of two.",
+   "thumb": "thumbs/3229857130558472.jpg"
+  },
+  {
+   "id": "81o_JmKqmM4",
+   "title": "Before Honda Cars, There Was an Engine on a Bicycle",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/81o_JmKqmM4",
+   "date": "2026-11-23",
+   "note": "Animated business story, 81 seconds.",
+   "thumb": "thumbs/81o_JmKqmM4.jpg"
+  },
+  {
+   "id": "S8tVXKifTCw",
+   "title": "A Shampoo Company Started With $700 and Black-and-White Labels",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/S8tVXKifTCw",
+   "date": "2026-11-22",
+   "note": "Animated business story, 79 seconds.",
+   "thumb": "thumbs/S8tVXKifTCw.jpg"
+  },
+  {
+   "id": "-dHufflgWDE",
+   "title": "The Laundress Who Helped Thousands of Women Earn",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/-dHufflgWDE",
+   "date": "2026-11-22",
+   "note": "Animated business story, 76 seconds.",
+   "thumb": "thumbs/-dHufflgWDE.jpg"
+  },
+  {
+   "id": "qSshLYq7YPA",
+   "title": "The Sauce Bottle That Made It to Space",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/qSshLYq7YPA",
+   "date": "2026-11-21",
+   "note": "Animated business story, 78 seconds.",
+   "thumb": "thumbs/qSshLYq7YPA.jpg"
+  },
+  {
+   "id": "FYXom36zmck",
+   "title": "Honda Mailed 50,000 Letters and Changed Its Future",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/FYXom36zmck",
+   "date": "2026-11-21",
+   "note": "Animated business story, 80 seconds.",
+   "thumb": "thumbs/FYXom36zmck.jpg"
+  },
+  {
+   "id": "zYet1UpJfkw",
+   "title": "Toyota's First Great Machine Wasn't a Car",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/zYet1UpJfkw",
+   "date": "2026-11-20",
+   "note": "Animated business story, 87 seconds.",
+   "thumb": "thumbs/zYet1UpJfkw.jpg"
+  },
+  {
+   "id": "IZJxS_HIw2E",
+   "title": "Yamaha Started With a Broken Organ and a Failed Prototype",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/IZJxS_HIw2E",
+   "date": "2026-11-20",
+   "note": "Animated business story, 79 seconds.",
+   "thumb": "thumbs/IZJxS_HIw2E.jpg"
+  },
+  {
+   "id": "lO-SXYx9qSA",
+   "title": "The Seasoning That Kept Eating Its Own Factory Equipment",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/lO-SXYx9qSA",
+   "date": "2026-11-19",
+   "note": "Animated business story, 86 seconds.",
+   "thumb": "thumbs/lO-SXYx9qSA.jpg"
+  },
+  {
+   "id": "WvK5nFZhBZ0",
+   "title": "NVIDIA Bet the Company on a Chip That Didn't Exist Yet",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/WvK5nFZhBZ0",
+   "date": "2026-11-19",
+   "note": "Animated business story, 95 seconds.",
+   "thumb": "thumbs/WvK5nFZhBZ0.jpg"
+  },
+  {
+   "id": "YSIB8l2eQe4",
+   "title": "Sega Paid NVIDIA to Walk Away, and Helped Save It",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/YSIB8l2eQe4",
+   "date": "2026-11-18",
+   "note": "Animated business story, 89 seconds.",
+   "thumb": "thumbs/YSIB8l2eQe4.jpg"
+  },
+  {
+   "id": "XHe_XVwuAJY",
+   "title": "How One Shoe Business Became a Philippine Retail Empire",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/XHe_XVwuAJY",
+   "date": "2026-11-18",
+   "note": "Animated business story, 72 seconds.",
+   "thumb": "thumbs/XHe_XVwuAJY.jpg"
+  },
+  {
+   "id": "ci0KKkCKGBc",
+   "title": "How a Tiny Bookshop Survived War and a Typhoon",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/ci0KKkCKGBc",
+   "date": "2026-11-18",
+   "note": "Animated business story, 63 seconds.",
+   "thumb": "thumbs/ci0KKkCKGBc.jpg"
+  },
+  {
+   "id": "Wxo1FrnD-5E",
+   "title": "How an Ice Cream Business Became a Filipino Food Giant",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/Wxo1FrnD-5E",
+   "date": "2026-11-18",
+   "note": "Animated business story, 69 seconds.",
+   "thumb": "thumbs/Wxo1FrnD-5E.jpg"
+  },
+  {
+   "id": "aw-Xb-JQb0k",
+   "title": "Why Mercury Drug Began With One Bottle of Medicine",
+   "series": "atvbiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/aw-Xb-JQb0k",
+   "date": "2026-11-17",
+   "note": "Animated business story, 73 seconds.",
+   "thumb": "thumbs/aw-Xb-JQb0k.jpg"
+  },
+  {
+   "id": "cj6Kqb2-DL8",
+   "title": "What Caused the Chernobyl Disaster?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/cj6Kqb2-DL8",
+   "date": "2026-11-17",
+   "note": "Animated history or science short, 94 seconds.",
+   "thumb": "thumbs/cj6Kqb2-DL8.jpg"
+  },
+  {
+   "id": "ajWzMqFZ0Tg",
+   "title": "How Did Vikings Travel So Far Across the Sea?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/ajWzMqFZ0Tg",
+   "date": "2026-11-17",
+   "note": "Animated history or science short, 91 seconds.",
+   "thumb": "thumbs/ajWzMqFZ0Tg.jpg"
+  },
+  {
+   "id": "W3tbdGaSEjs",
+   "title": "Why Did the Titanic Sink?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/W3tbdGaSEjs",
+   "date": "2026-11-17",
+   "note": "Animated history or science short, 91 seconds.",
+   "thumb": "thumbs/W3tbdGaSEjs.jpg"
+  },
+  {
+   "id": "HL_wC4-nzJw",
+   "title": "Why Did the Western Roman Empire Fall?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/HL_wC4-nzJw",
+   "date": "2026-11-17",
+   "note": "Animated history or science short, 96 seconds.",
+   "thumb": "thumbs/HL_wC4-nzJw.jpg"
+  },
+  {
+   "id": "ydQXpe-E5zc",
+   "title": "Why Did Napoleon Lose at Waterloo?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/ydQXpe-E5zc",
+   "date": "2026-11-16",
+   "note": "Animated history or science short, 81 seconds.",
+   "thumb": "thumbs/ydQXpe-E5zc.jpg"
+  },
+  {
+   "id": "3KO-jsp9GwE",
+   "title": "How Did Napoleon Become Emperor of France?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/3KO-jsp9GwE",
+   "date": "2026-11-16",
+   "note": "Animated history or science short, 92 seconds.",
+   "thumb": "thumbs/3KO-jsp9GwE.jpg"
+  },
+  {
+   "id": "G_DHZYB8fpQ",
+   "title": "Why Was Hatshepsut Erased from History?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/G_DHZYB8fpQ",
+   "date": "2026-11-16",
+   "note": "Animated history or science short, 92 seconds.",
+   "thumb": "thumbs/G_DHZYB8fpQ.jpg"
+  },
+  {
+   "id": "FVNvaENTbZI",
+   "title": "How Did Hatshepsut Become Pharaoh?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/FVNvaENTbZI",
+   "date": "2026-11-16",
+   "note": "Animated history or science short, 93 seconds.",
+   "thumb": "thumbs/FVNvaENTbZI.jpg"
+  },
+  {
+   "id": "SfUxWoRMOhM",
+   "title": "Was Cleopatra Actually Egyptian?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/SfUxWoRMOhM",
+   "date": "2026-11-15",
+   "note": "Animated history or science short, 98 seconds.",
+   "thumb": "thumbs/SfUxWoRMOhM.jpg"
+  },
+  {
+   "id": "12B2kv652iY",
+   "title": "How Did Cleopatra Become Queen of Egypt?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/12B2kv652iY",
+   "date": "2026-11-15",
+   "note": "Animated history or science short, 93 seconds.",
+   "thumb": "thumbs/12B2kv652iY.jpg"
+  },
+  {
+   "id": "CuDoAr3dl2g",
+   "title": "Why Is the Mona Lisa So Famous?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/CuDoAr3dl2g",
+   "date": "2026-11-15",
+   "note": "Animated history or science short, 88 seconds.",
+   "thumb": "thumbs/CuDoAr3dl2g.jpg"
+  },
+  {
+   "id": "nMXhyZmzz4g",
+   "title": "What Really Happened Between Tesla and Edison?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/nMXhyZmzz4g",
+   "date": "2026-11-15",
+   "note": "Animated history or science short, 96 seconds.",
+   "thumb": "thumbs/nMXhyZmzz4g.jpg"
+  },
+  {
+   "id": "nvaKd8cVaPI",
+   "title": "Steve Jobs Lost Apple. Then He Won It Back.",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/nvaKd8cVaPI",
+   "date": "2026-11-14",
+   "note": "Animated history or science short, 93 seconds.",
+   "thumb": "thumbs/nvaKd8cVaPI.jpg"
+  },
+  {
+   "id": "7Dz1QVKuyME",
+   "title": "Two Nobel Prizes in Two Different Sciences.",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/7Dz1QVKuyME",
+   "date": "2026-11-14",
+   "note": "Animated history or science short, 91 seconds.",
+   "thumb": "thumbs/7Dz1QVKuyME.jpg"
+  },
+  {
+   "id": "qdfyiptgp5g",
+   "title": "Did Einstein Really Fail Math?",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/qdfyiptgp5g",
+   "date": "2026-11-14",
+   "note": "Animated history or science short, 88 seconds.",
+   "thumb": "thumbs/qdfyiptgp5g.jpg"
+  },
+  {
+   "id": "QZzwhXKaWhQ",
+   "title": "How Einstein Went From Patent Clerk to Genius",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/QZzwhXKaWhQ",
+   "date": "2026-11-14",
+   "note": "Animated history or science short, 97 seconds.",
+   "thumb": "thumbs/QZzwhXKaWhQ.jpg"
+  },
+  {
+   "id": "t0nwEI7coFA",
+   "title": "She Wasn't Just a Queen. She Was a Pharaoh.",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/t0nwEI7coFA",
+   "date": "2026-11-13",
+   "note": "Animated history or science short, 57 seconds.",
+   "thumb": "thumbs/t0nwEI7coFA.jpg"
+  },
+  {
+   "id": "2_JMQ1GoPuk",
+   "title": "Cleopatra's Last Gamble Was a Sea Battle.",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/2_JMQ1GoPuk",
+   "date": "2026-11-13",
+   "note": "Animated history or science short, 60 seconds.",
+   "thumb": "thumbs/2_JMQ1GoPuk.jpg"
+  },
+  {
+   "id": "ePulzXcfGbw",
+   "title": "At 15, He Invented a New Way to Read.",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/ePulzXcfGbw",
+   "date": "2026-11-12",
+   "note": "Animated history or science short, 59 seconds.",
+   "thumb": "thumbs/ePulzXcfGbw.jpg"
+  },
+  {
+   "id": "4_lKX2WIRE4",
+   "title": "They Exiled Napoleon. Then He Came Back.",
+   "series": "atvhist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/shorts/4_lKX2WIRE4",
+   "date": "2026-11-12",
+   "note": "Animated history or science short, 61 seconds.",
+   "thumb": "thumbs/4_lKX2WIRE4.jpg"
+  }
+ ]
+}
