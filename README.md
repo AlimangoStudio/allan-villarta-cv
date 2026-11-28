@@ -19,8 +19,9 @@ I run marketing for a doctor-led clinic and build the systems behind it: ads, sh
 - [What I do](#what-i-do)
 - [Measured results](#measured-results)
 - [Video portfolio](#video-portfolio)
+- [Products and systems built in 2026](#products-and-systems-built-in-2026)
 - [How the videos are made](#how-the-videos-are-made)
-- [Tools](#tools)
+- [Software and stack used](#software-and-stack-used)
 - [Experience in brief](#experience-in-brief)
 - [Contact](#contact)
 - [Adding a video](#adding-a-video)
@@ -152,6 +153,48 @@ My role: concept, script, edit and publishing.
 
 <!-- GRID:END -->
 
+<!-- PRODUCTS:START -->
+## Products and systems built in 2026
+
+My role on all of them: Founder and product lead: requirements, workflow design, AI-assisted build (Claude, Codex, ChatGPT) with tests and review, deployment and operations.
+
+Descriptions are general. Private repositories are not published, and no client, patient or child data appears here.
+
+### Platforms
+
+- **[Alimango One](https://alimango.app).** A multi-clinic operations platform. Clinics get online booking, intake, patient records, reminders, a CMS for each branch, a Tenant Tower for the clinic owner, a Landlord admin for subscriptions and AI-assisted Messenger replies that ask for the booking. It runs the first client's clinic website. *Live (in daily use). Private repository. Stack: Laravel (PHP), PostgreSQL, Vue 3, Rust background workers.*
+- **Clinic TV launcher.** A calm, ad-free home screen for the clinic waiting-room TV box: clock, weather, a slideshow of services and a dock of apps. It switches to a full-screen showcase when idle. *Live (in daily use). Private (not published). Stack: Android WebView app, HTML and JavaScript.*
+
+### Marketing and CRM
+
+- **[Alimango Studios CRM and agency platform](https://crm.alimango.app).** The studio's own CRM at crm.alimango.app. It handles sign-ups, automatic Facebook Page analysis with a branded report, Meta ads reading and reporting, content calendars with client approval, posting by API and a client portal. *Live (in daily use). Private repository. Stack: Rust, PostgreSQL, Meta Marketing and Graph APIs, YouTube Data API, HTML and TypeScript.*
+- **Alimango Marketing.** A read-only marketing intelligence project that shows each client where customers find them on Google and social media, and which leads became paying customers. It also holds a reusable marketing-operator skill for AI agents with documented workflows. *Prototype. Private repository. Stack: Node.js (JavaScript), PostgreSQL, Google Search Console and GA4 data.*
+- **Yappy.** A script builder, teleprompter and recorder inside the Alimango One marketing tools. Clinic staff write a short script, read it from the prompter and record a vertical talking-head video, which is then edited in the video pipeline below. *Live. Private repository (part of Alimango One). Stack: Vue 3, in-browser recording.*
+- **Local search rank tracker.** A scheduled check twice a week of where the clinic appears on Google Maps and in Search Console for chosen search terms, saved with screenshots and a comparison to the previous run. *Internal tool. Private (not published). Stack: Node.js, Playwright, Windows Task Scheduler.*
+
+### Learning
+
+- **DailyQuest.** A tablet-first learning app for Pre-K to Grade 6. Short lessons, adaptive practice, quests, coins and badges, exam-review packs with spoken explanations and weekly parent reports. Rewards are kept separate from the academic record, so a child is never promoted on coins. *Live (in daily use). Private repository. Stack: Laravel 12, Vue 3, Tailwind and Vite, PostgreSQL, Rust workers, ElevenLabs voices.*
+
+### Video and content tools
+
+- **Video production pipeline and skills.** The working handbook, a library of agent skills and QA scripts for making videos: talking-head reels, explainers, ad variants, captions and title thumbnails, with the same staged workflow and quality gates for every job. Final files are published through the platform APIs. *Live (in daily use). Private repository. Stack: TypeScript, Python, shell scripts, ffmpeg, Remotion, HyperFrames.*
+- **Alimango TV animation renderer.** Code that turns a script into a finished vertical animated short: character rigs, scenes, narration timing, burned-in captions, music and sound effects. It makes the history and business shorts on the Alimango TV channel. *Live (in daily use). Private repository. Stack: TypeScript, Remotion, ElevenLabs voice, music and sound effects.*
+- **AI short-film production pipeline.** Tooling for planning and producing a scripted short film with AI video: story bible, screenplay, shot lists, reference frames and generation. No titles or story are shown here. *In development. Private repository. Stack: Python, shell scripts, Seedance.*
+- **Alimango media library.** One shared catalogue of licensed sound effects and voices for every build and video, with the licence, source and allowed use recorded for each file. The audio itself is stored privately. *Internal tool. Private repository. Stack: Python, JSON schemas.*
+
+### Utilities
+
+- **[AlimangoPDF](https://github.com/AlimangoStudio/alimangopdf).** A small macOS app that makes filled PDF forms print cleanly: long answers wrap and shrink to fit their boxes, and stacked row boxes merge into one paragraph. *Live (in daily use). Public repository. Stack: AppleScript, Node.js (pdf-lib), qpdf.*
+- **[Chill TV](https://github.com/AlimangoStudio/chill-tv).** Calm, ad-free home screens for Android TV boxes: a family Home and a business Showcase, plus a floating remote for Mac and Windows. It is the public, customisable version of the clinic TV launcher. *In development. Public repository. Stack: HTML and JavaScript, Java (Android), Python, Swift and C# remotes.*
+- **PhoneDrop and Clean My Phone.** Moves photos and videos from a phone to a computer over Wi-Fi or cable without a cloud account, skips files already copied, and helps clear space on the phone. *Prototype. Private repository. Stack: Node.js, ADB.*
+- **Stream deck control surface.** A Mirabox stream deck set up in English through Bitfocus Companion: one key per daily site, sound-output switching, and an animated status screen. *Internal tool. Private repository. Stack: Bitfocus Companion, C#, Python.*
+- **Shared agent memory.** A shared memory and job tracker that every AI agent reads before working: open jobs, app registry, an error library with permanent codes, and the rules for deployment and review. *Internal tool. Private repository (read-only mirror). Stack: Python, command-line tools on the Linux VPS.*
+- **[Clinical Vision Evals](https://github.com/AlimangoStudio/clinical-vision-evals).** A research prototype for comparing clinician-recorded observations with illustrative reference patterns. It uses synthetic data only, is not clinically validated and does not diagnose. *Prototype. Public repository. Stack: Python, GitHub Actions.*
+- **[Alimango AI Governance Lab](https://github.com/AlimangoStudio/Alimango-ai-governance).** Public research and reference patterns for governed AI-agent engineering: specs first, evidence gates and adversarial review. *Prototype. Public repository. Stack: Python.*
+
+<!-- PRODUCTS:END -->
+
 ## How the videos are made
 
 1. **Brief.** One question or one message per video, the audience, and the call to action. For the clinic, the call to action is always to message us to book a free consultation.
@@ -163,9 +206,18 @@ My role: concept, script, edit and publishing.
 7. **Publishing.** Through the official platform APIs where they allow it, on a schedule, so every post is logged and can be traced.
 8. **Review.** A person watches the final cut before it goes out. Nothing is published without that.
 
-## Tools
+<!-- STACK:START -->
+## Software and stack used
 
-Premiere Pro, DaVinci Resolve, Claude, ChatGPT, Codex, Meta Ads Manager, Meta Business Suite, YouTube Studio, Google Search Console, GA4, Google Business Profile, Google Workspace, GitHub.
+- **Back end and data:** Laravel / PHP, PostgreSQL, Rust (background workers, agency collector), Python, Node.js, Linux VPS
+- **Front end:** Vue 3, Vite, Tailwind, TypeScript, JavaScript, Remotion
+- **Testing and delivery:** Playwright, GitHub Actions and CI, Unit and regression tests
+- **Marketing and analytics:** Meta Ads Manager, Meta Business Suite, Meta Marketing and Graph APIs, YouTube Data API, YouTube Studio, Google Search Console, GA4, Google Business Profile, Google Workspace
+- **AI and voice:** Claude, Codex, ChatGPT, ElevenLabs, OpenAI text to speech, Seedance
+- **Video and design:** ffmpeg, HyperFrames, Premiere Pro, DaVinci Resolve, Bitfocus Companion
+- **Source control:** GitHub
+
+<!-- STACK:END -->
 
 ## Experience in brief
 
@@ -190,6 +242,7 @@ All the data lives in one file, `portfolio/videos.json`. The web page and the RE
 2. Save a thumbnail to `portfolio/thumbs/<id>.jpg`, about 400 px wide, under 60 KB.
 3. Add an entry to `videos` in `portfolio/videos.json`: `id`, `title`, `series` (one of the `series` ids), `platform`, `url`, `date` (YYYY-MM-DD), `note` (one sentence), `thumb` (`thumbs/<id>.jpg`).
 4. Run `python tools/build_readme.py` to rebuild the grid above.
-5. Commit and push. GitHub Pages updates the web page in a minute or two.
+5. Products and stack live in `portfolio/products.json`; the same command rebuilds that README section and the CV page section.
+6. Commit and push. GitHub Pages updates the web page in a minute or two.
 
 Do not commit video files, drafts, or anything not yet published.

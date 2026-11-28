@@ -1,0 +1,236 @@
+{
+ "role": "Founder and product lead: requirements, workflow design, AI-assisted build (Claude, Codex, ChatGPT) with tests and review, deployment and operations.",
+ "note": "Descriptions are general. Private repositories are not published, and no client, patient or child data appears here.",
+ "groups": [
+  {
+   "title": "Platforms",
+   "items": [
+    {
+     "name": "Alimango One",
+     "text": "A multi-clinic operations platform. Clinics get online booking, intake, patient records, reminders, a CMS for each branch, a Tenant Tower for the clinic owner, a Landlord admin for subscriptions and AI-assisted Messenger replies that ask for the booking. It runs the first client's clinic website.",
+     "status": "Live (in daily use)",
+     "repo": "Private repository",
+     "link": "https://alimango.app",
+     "stack": "Laravel (PHP), PostgreSQL, Vue 3, Rust background workers"
+    },
+    {
+     "name": "Clinic TV launcher",
+     "text": "A calm, ad-free home screen for the clinic waiting-room TV box: clock, weather, a slideshow of services and a dock of apps. It switches to a full-screen showcase when idle.",
+     "status": "Live (in daily use)",
+     "repo": "Private (not published)",
+     "stack": "Android WebView app, HTML and JavaScript"
+    }
+   ]
+  },
+  {
+   "title": "Marketing and CRM",
+   "items": [
+    {
+     "name": "Alimango Studios CRM and agency platform",
+     "text": "The studio's own CRM at crm.alimango.app. It handles sign-ups, automatic Facebook Page analysis with a branded report, Meta ads reading and reporting, content calendars with client approval, posting by API and a client portal.",
+     "status": "Live (in daily use)",
+     "repo": "Private repository",
+     "link": "https://crm.alimango.app",
+     "stack": "Rust, PostgreSQL, Meta Marketing and Graph APIs, YouTube Data API, HTML and TypeScript"
+    },
+    {
+     "name": "Alimango Marketing",
+     "text": "A read-only marketing intelligence project that shows each client where customers find them on Google and social media, and which leads became paying customers. It also holds a reusable marketing-operator skill for AI agents with documented workflows.",
+     "status": "Prototype",
+     "repo": "Private repository",
+     "stack": "Node.js (JavaScript), PostgreSQL, Google Search Console and GA4 data"
+    },
+    {
+     "name": "Yappy",
+     "text": "A script builder, teleprompter and recorder inside the Alimango One marketing tools. Clinic staff write a short script, read it from the prompter and record a vertical talking-head video, which is then edited in the video pipeline below.",
+     "status": "Live",
+     "repo": "Private repository (part of Alimango One)",
+     "stack": "Vue 3, in-browser recording"
+    },
+    {
+     "name": "Local search rank tracker",
+     "text": "A scheduled check twice a week of where the clinic appears on Google Maps and in Search Console for chosen search terms, saved with screenshots and a comparison to the previous run.",
+     "status": "Internal tool",
+     "repo": "Private (not published)",
+     "stack": "Node.js, Playwright, Windows Task Scheduler"
+    }
+   ]
+  },
+  {
+   "title": "Learning",
+   "items": [
+    {
+     "name": "DailyQuest",
+     "text": "A tablet-first learning app for Pre-K to Grade 6. Short lessons, adaptive practice, quests, coins and badges, exam-review packs with spoken explanations and weekly parent reports. Rewards are kept separate from the academic record, so a child is never promoted on coins.",
+     "status": "Live (in daily use)",
+     "repo": "Private repository",
+     "stack": "Laravel 12, Vue 3, Tailwind and Vite, PostgreSQL, Rust workers, ElevenLabs voices"
+    }
+   ]
+  },
+  {
+   "title": "Video and content tools",
+   "items": [
+    {
+     "name": "Video production pipeline and skills",
+     "text": "The working handbook, a library of agent skills and QA scripts for making videos: talking-head reels, explainers, ad variants, captions and title thumbnails, with the same staged workflow and quality gates for every job. Final files are published through the platform APIs.",
+     "status": "Live (in daily use)",
+     "repo": "Private repository",
+     "stack": "TypeScript, Python, shell scripts, ffmpeg, Remotion, HyperFrames"
+    },
+    {
+     "name": "Alimango TV animation renderer",
+     "text": "Code that turns a script into a finished vertical animated short: character rigs, scenes, narration timing, burned-in captions, music and sound effects. It makes the history and business shorts on the Alimango TV channel.",
+     "status": "Live (in daily use)",
+     "repo": "Private repository",
+     "stack": "TypeScript, Remotion, ElevenLabs voice, music and sound effects"
+    },
+    {
+     "name": "AI short-film production pipeline",
+     "text": "Tooling for planning and producing a scripted short film with AI video: story bible, screenplay, shot lists, reference frames and generation. No titles or story are shown here.",
+     "status": "In development",
+     "repo": "Private repository",
+     "stack": "Python, shell scripts, Seedance"
+    },
+    {
+     "name": "Alimango media library",
+     "text": "One shared catalogue of licensed sound effects and voices for every build and video, with the licence, source and allowed use recorded for each file. The audio itself is stored privately.",
+     "status": "Internal tool",
+     "repo": "Private repository",
+     "stack": "Python, JSON schemas"
+    }
+   ]
+  },
+  {
+   "title": "Utilities",
+   "items": [
+    {
+     "name": "AlimangoPDF",
+     "text": "A small macOS app that makes filled PDF forms print cleanly: long answers wrap and shrink to fit their boxes, and stacked row boxes merge into one paragraph.",
+     "status": "Live (in daily use)",
+     "repo": "Public repository",
+     "link": "https://github.com/AlimangoStudio/alimangopdf",
+     "stack": "AppleScript, Node.js (pdf-lib), qpdf"
+    },
+    {
+     "name": "Chill TV",
+     "text": "Calm, ad-free home screens for Android TV boxes: a family Home and a business Showcase, plus a floating remote for Mac and Windows. It is the public, customisable version of the clinic TV launcher.",
+     "status": "In development",
+     "repo": "Public repository",
+     "link": "https://github.com/AlimangoStudio/chill-tv",
+     "stack": "HTML and JavaScript, Java (Android), Python, Swift and C# remotes"
+    },
+    {
+     "name": "PhoneDrop and Clean My Phone",
+     "text": "Moves photos and videos from a phone to a computer over Wi-Fi or cable without a cloud account, skips files already copied, and helps clear space on the phone.",
+     "status": "Prototype",
+     "repo": "Private repository",
+     "stack": "Node.js, ADB"
+    },
+    {
+     "name": "Stream deck control surface",
+     "text": "A Mirabox stream deck set up in English through Bitfocus Companion: one key per daily site, sound-output switching, and an animated status screen.",
+     "status": "Internal tool",
+     "repo": "Private repository",
+     "stack": "Bitfocus Companion, C#, Python"
+    },
+    {
+     "name": "Shared agent memory",
+     "text": "A shared memory and job tracker that every AI agent reads before working: open jobs, app registry, an error library with permanent codes, and the rules for deployment and review.",
+     "status": "Internal tool",
+     "repo": "Private repository (read-only mirror)",
+     "stack": "Python, command-line tools on the Linux VPS"
+    },
+    {
+     "name": "Clinical Vision Evals",
+     "text": "A research prototype for comparing clinician-recorded observations with illustrative reference patterns. It uses synthetic data only, is not clinically validated and does not diagnose.",
+     "status": "Prototype",
+     "repo": "Public repository",
+     "link": "https://github.com/AlimangoStudio/clinical-vision-evals",
+     "stack": "Python, GitHub Actions"
+    },
+    {
+     "name": "Alimango AI Governance Lab",
+     "text": "Public research and reference patterns for governed AI-agent engineering: specs first, evidence gates and adversarial review.",
+     "status": "Prototype",
+     "repo": "Public repository",
+     "link": "https://github.com/AlimangoStudio/Alimango-ai-governance",
+     "stack": "Python"
+    }
+   ]
+  }
+ ],
+ "stack": [
+  {
+   "title": "Back end and data",
+   "items": [
+    "Laravel / PHP",
+    "PostgreSQL",
+    "Rust (background workers, agency collector)",
+    "Python",
+    "Node.js",
+    "Linux VPS"
+   ]
+  },
+  {
+   "title": "Front end",
+   "items": [
+    "Vue 3",
+    "Vite",
+    "Tailwind",
+    "TypeScript",
+    "JavaScript",
+    "Remotion"
+   ]
+  },
+  {
+   "title": "Testing and delivery",
+   "items": [
+    "Playwright",
+    "GitHub Actions and CI",
+    "Unit and regression tests"
+   ]
+  },
+  {
+   "title": "Marketing and analytics",
+   "items": [
+    "Meta Ads Manager",
+    "Meta Business Suite",
+    "Meta Marketing and Graph APIs",
+    "YouTube Data API",
+    "YouTube Studio",
+    "Google Search Console",
+    "GA4",
+    "Google Business Profile",
+    "Google Workspace"
+   ]
+  },
+  {
+   "title": "AI and voice",
+   "items": [
+    "Claude",
+    "Codex",
+    "ChatGPT",
+    "ElevenLabs",
+    "OpenAI text to speech",
+    "Seedance"
+   ]
+  },
+  {
+   "title": "Video and design",
+   "items": [
+    "ffmpeg",
+    "HyperFrames",
+    "Premiere Pro",
+    "DaVinci Resolve",
+    "Bitfocus Companion"
+   ]
+  },
+  {
+   "title": "Source control",
+   "items": [
+    "GitHub"
+   ]
+  }
+ ]
+}
